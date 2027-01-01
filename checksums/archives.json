@@ -1,0 +1,329 @@
+{
+  "version": "v1.0.0",
+  "archives": [
+    {
+      "name": "JLU-Scenes.zip",
+      "group": "scenes",
+      "size": 230416657,
+      "unpacked": 230422339,
+      "files": 6,
+      "sha256": "6bb792043f7eaf4f11724e2e318e90f070f3d902b735fcc7222dddca19a2d27e",
+      "contents": "62faa90e5bb0d87c1b8335f7fdaeff2267c04c674f2e6b22ebfc3be1d1a98db8"
+    },
+    {
+      "name": "JLU-Build.zip",
+      "group": "build",
+      "size": 166465366,
+      "unpacked": 166692149,
+      "files": 61,
+      "sha256": "e07ee3b81c2380d93eccb0e668cb3666a35020b7c837115318982773ddb4b652",
+      "contents": "35322a7863a7cf807098ae25fa4b4099ee4dd26b49cdfd149eaa13f6274eaa3d"
+    },
+    {
+      "name": "JLU-Edit.zip",
+      "group": "edit",
+      "size": 380200646,
+      "unpacked": 391038130,
+      "files": 179,
+      "sha256": "a1a9b5f2df6bacc04409af2d0517d949358fd7a108320c730d4605e7d4c37aa1",
+      "contents": "b1ef7ad2451e2064b9ea26b55d975276c2997807a1c22ecea45ae7fdaf1a5cb4"
+    },
+    {
+      "name": "JLU-Graphics.zip",
+      "group": "layers",
+      "size": 532084002,
+      "unpacked": 689673220,
+      "files": 1333,
+      "sha256": "b15ccd8799ddd17214f0ea42eb485e62b8ab74654a6a9d1018ed96506a3824b6",
+      "contents": "63d51fda82adfe71bdf4a09c72b6821c95eee3cfbbf9febe14511f2e8d94da33"
+    },
+    {
+      "name": "JLU-Plates-0000-0047.zip",
+      "group": "early",
+      "size": 453797992,
+      "unpacked": 453772818,
+      "files": 144,
+      "sha256": "757c1a39e14038ac3cff2f40fa3d6862d109105ab335c2561ed03bc56886ef04",
+      "contents": "c5322961d9a7f522b251d7cc164d4adea672b694f880d8cc212a58431508a8fe"
+    },
+    {
+      "name": "JLU-Plates-0048-0097.zip",
+      "group": "early",
+      "size": 453958603,
+      "unpacked": 453932381,
+      "files": 150,
+      "sha256": "38963f156a8404a6a572d571b1ccef6dd3131d438211de0c0e28c53241efc949",
+      "contents": "797e4fdb90ab3f22c1cb8edcea71d148375633a1b69e468b77a71400a36ab0c9"
+    },
+    {
+      "name": "JLU-Plates-0098-0148.zip",
+      "group": "early",
+      "size": 455900075,
+      "unpacked": 455873329,
+      "files": 153,
+      "sha256": "9f34d0b150d065f1704770e149c7b7e440040f22d50642e502abeaf44310de17",
+      "contents": "109c798be017042983636191ec745bd786a6f8a992211cf0fd0ce4502b1da457"
+    },
+    {
+      "name": "JLU-Plates-0149-0188.zip",
+      "group": "early",
+      "size": 453973388,
+      "unpacked": 453952406,
+      "files": 120,
+      "sha256": "96dbc84d3b5399530d1f2d27778df7e1512f9d54a30550bf42507d23b40b69db",
+      "contents": "7cfc67da7e6c2224a9127b57ccbd571766682c5f0329e780293f19f4493f22eb"
+    },
+    {
+      "name": "JLU-Plates-0189-0230.zip",
+      "group": "early",
+      "size": 448593660,
+      "unpacked": 448571630,
+      "files": 126,
+      "sha256": "e8a92e915e18788907bca7583adec728aa321a9ea66ca26eb68e94133ce1bc1b",
+      "contents": "d592d69cf35f60017b52a4bbc6b79c423b15fa4ac4b082dfd76a4516941e6528"
+    },
+    {
+      "name": "JLU-Plates-0231-0269.zip",
+      "group": "early",
+      "size": 458696017,
+      "unpacked": 458675559,
+      "files": 117,
+      "sha256": "585fa8255bdaa7fd0f3d243989ca958280a35b6233a9c86cfaa722577a741a95",
+      "contents": "d0de4c2fee65711969b621f8832c0a7c8fc40c678b80dcae59f4af091df756db"
+    },
+    {
+      "name": "JLU-Plates-0270-0312.zip",
+      "group": "early",
+      "size": 451615316,
+      "unpacked": 451592762,
+      "files": 129,
+      "sha256": "14cc3f875b5972eb5cdd777939de6683b8c6ecd895b9a01c983a6f3d3b34fda1",
+      "contents": "67a301e2bcb999a12a22bf70855a6af891f322aa4cb8185229e4cb836861ff44"
+    },
+    {
+      "name": "JLU-Plates-0313-0355.zip",
+      "group": "early",
+      "size": 445869701,
+      "unpacked": 445847147,
+      "files": 129,
+      "sha256": "80026047226fe319fe63cdafd8be45008c2b78ce8b21f28e74cacbb2e94b030c",
+      "contents": "2f577d485ec52869e368577ea6db21805e3fcfd1396246ac9c569b1b7f3cdcaa"
+    },
+    {
+      "name": "JLU-Plates-0356-0400.zip",
+      "group": "early",
+      "size": 448365270,
+      "unpacked": 448341668,
+      "files": 135,
+      "sha256": "922e398a7bf2ba80ee9f9574b68b2e5773c56297909ea34acfecbe5c793bfa1e",
+      "contents": "95894b24cf3031b3b3960b5504d65cad58bbc1db3bcaf2b0e39396012ccf67a0"
+    },
+    {
+      "name": "JLU-Plates-0401-0453.zip",
+      "group": "late",
+      "size": 469588235,
+      "unpacked": 469560441,
+      "files": 159,
+      "sha256": "1b1e47d2652b29cfc05b36e1849a23c2ae8fb526b6db91f97aa8c299ad212c9a",
+      "contents": "942eda077f0fa36b360af325cad02655627a1f86abefbd65571746565c8c099e"
+    },
+    {
+      "name": "JLU-Plates-0454-0499.zip",
+      "group": "late",
+      "size": 473784101,
+      "unpacked": 473759975,
+      "files": 138,
+      "sha256": "3d4d89ef0e9ff092905cd965d6430c6a7afe79525c7c9864a20bc3305b83f2c0",
+      "contents": "2b5d597a481e3ddbebd4e173bcf6a08fc41a62e9d4d48a76a3533561668a6938"
+    },
+    {
+      "name": "JLU-Plates-0500-0541.zip",
+      "group": "late",
+      "size": 467565608,
+      "unpacked": 467543578,
+      "files": 126,
+      "sha256": "4e3cf394a44e7b934a7d8dff5cad479979c80029de03bcee3ad7011bbe9c497a",
+      "contents": "2643b6bf904f50a5559b568a8b8c18750fa5327c598684c4850134436b262556"
+    },
+    {
+      "name": "JLU-Plates-0542-0580.zip",
+      "group": "late",
+      "size": 460749886,
+      "unpacked": 460729428,
+      "files": 117,
+      "sha256": "c1735f6a29dacc6975c8c5d6de5d460893423120ce35fcfb5467df2be4aeb307",
+      "contents": "1c7241d1fffe3dfd1ca9af9cd4822dae8e5f4e4f37d1b18601633b1e8ec3cbf7"
+    },
+    {
+      "name": "JLU-Plates-0581-0620.zip",
+      "group": "late",
+      "size": 467496418,
+      "unpacked": 467475436,
+      "files": 120,
+      "sha256": "7fc3869bf9843bc31c9a1af4c492a21ed1aa5f19dec391506be94d8848574d38",
+      "contents": "54e398547ed62eaa19f95d749832fbe9ef8278ff2462fbc1a64e5fe6879dea93"
+    },
+    {
+      "name": "JLU-Plates-0621-0657.zip",
+      "group": "late",
+      "size": 471113554,
+      "unpacked": 471094144,
+      "files": 111,
+      "sha256": "56c374546f38a9630c9f6af22ebac1738629de701a24efa21cc8021f1ca31520",
+      "contents": "cf9524144e731a6c39e50613f54016ea1b00eed062d5108f4f8904634462d283"
+    },
+    {
+      "name": "JLU-Plates-0658-0694.zip",
+      "group": "late",
+      "size": 472186949,
+      "unpacked": 472167539,
+      "files": 111,
+      "sha256": "e6ddcb80313daeceae18316f5211f6b48f5db3a1271321cfb4d60d113b1e6238",
+      "contents": "2db7ea15013209f916d6808f4818a9d6476e73307964cd6aedd5f41cc9e5f800"
+    },
+    {
+      "name": "JLU-Plates-0695-0731.zip",
+      "group": "late",
+      "size": 457586570,
+      "unpacked": 457567160,
+      "files": 111,
+      "sha256": "4847cbf554b72236758f15b286126e30ac18e74d23a187b478e19a8c4b21fc53",
+      "contents": "b00d0c614986b178c30d1033196271ba53434dc86b5373e11ceb4eb91d386190"
+    },
+    {
+      "name": "JLU-Plates-0732-0773.zip",
+      "group": "late",
+      "size": 478095127,
+      "unpacked": 478073097,
+      "files": 126,
+      "sha256": "7be6249651ddcda32c76b85a687db0b48411d2e8a007356cf404112b15566179",
+      "contents": "cc012c69e6a96d584231d73de4a97eafc72ca2ba43df19c7525d1a5b132b45c2"
+    },
+    {
+      "name": "JLU-Plates-0774-0812.zip",
+      "group": "late",
+      "size": 458021793,
+      "unpacked": 458001335,
+      "files": 117,
+      "sha256": "49722de1fb0c50ce3be444f7bda3b42f83262e64bba5ee2e4edd442b2e61e8ee",
+      "contents": "a01c1654de2d86f9d80a468455508fc2d8dff6dfca12124ae980c2ca98164441"
+    },
+    {
+      "name": "JLU-Plates-0813-0852.zip",
+      "group": "late",
+      "size": 474267348,
+      "unpacked": 474246366,
+      "files": 120,
+      "sha256": "e7df47601f5bdf3327660599d203c9d9566e16119656710dde7ceb445db6ee54",
+      "contents": "6f01f0f569c8023f9d376ce70073d570a0f19b244511830ee56bdcaffd09ff25"
+    },
+    {
+      "name": "JLU-Plates-0853-0897.zip",
+      "group": "late",
+      "size": 466602548,
+      "unpacked": 466578946,
+      "files": 135,
+      "sha256": "4e2d73e810c1d258cc92ebfb557ec76e5c954c336da046983438d20e683e2182",
+      "contents": "e34f8ee0736b88fe4dbacc72f80c19f14b2f17988791fb0ac2a2e7d477103e02"
+    },
+    {
+      "name": "JLU-Plates-0898-0953.zip",
+      "group": "late",
+      "size": 468790947,
+      "unpacked": 468761581,
+      "files": 168,
+      "sha256": "6df30350264647c7a3b9af4890eb88e5e17ad095fdeca94024beb02e2b8251cd",
+      "contents": "7dbd17310baabe6be00543716d1dffb718b929d0ff845ae351977f2537e8542a"
+    },
+    {
+      "name": "JLU-Plates-0954-0999.zip",
+      "group": "late",
+      "size": 466470584,
+      "unpacked": 466446458,
+      "files": 138,
+      "sha256": "0be4261aaca424eef213653add1d1780f43f16e41fa231eb98c506f083d38eec",
+      "contents": "4e4053722ac2a51347d886fde4f2879f6bc028a9f10d6ef9574ef21a428a746c"
+    },
+    {
+      "name": "JLU-Plates-1000-1044.zip",
+      "group": "late",
+      "size": 462753147,
+      "unpacked": 462729545,
+      "files": 135,
+      "sha256": "39c77c7b579dee3a5ecf6ffeef82bdc9306ac6dbabbbb17fcffe2508d08c26db",
+      "contents": "7bfada7de8a450a965257eeca8bdf5f3af43c4108d4b4cdff845b2b6f50903d2"
+    },
+    {
+      "name": "JLU-Plates-1045-1084.zip",
+      "group": "late",
+      "size": 467559766,
+      "unpacked": 467538784,
+      "files": 120,
+      "sha256": "71430b357ec6de4865df84d5f0fc3c3530eeb83a8846f98822daf52aa39c121e",
+      "contents": "42b93c7c6d7cf7eec6bc1fc7ce8206b53622d4db52b3af339af6bf239ae4d918"
+    },
+    {
+      "name": "JLU-Plates-1085-1132.zip",
+      "group": "late",
+      "size": 465429698,
+      "unpacked": 465404524,
+      "files": 144,
+      "sha256": "675e81949a505083b50270f5afeb3b3bfc627f7a643a8e2054bbf60b0f119d64",
+      "contents": "4141794da66036723de4832e59cd69327909423864f2e980a4e23e386022c2ee"
+    },
+    {
+      "name": "JLU-Plates-1133-1185.zip",
+      "group": "late",
+      "size": 470583939,
+      "unpacked": 470556145,
+      "files": 159,
+      "sha256": "d60074dceab940c2e62ab6a15d1130ac59ba58b609949d4341fe4d3c1fbe87b2",
+      "contents": "d5aa7151197e340d3eb31016d53504f7fcacd42236167575225198e616607873"
+    },
+    {
+      "name": "JLU-Plates-1186-1234.zip",
+      "group": "late",
+      "size": 467008093,
+      "unpacked": 466982395,
+      "files": 147,
+      "sha256": "f1b38850879742c3baab47f43bc428158cac80bc20c50e6f3bf3780a9fb14229",
+      "contents": "f8c2ca936e7b0ba0a71dddca24c0ba8f0f546ecd00b505348d72cfab1f885794"
+    },
+    {
+      "name": "JLU-Plates-1235-1277.zip",
+      "group": "late",
+      "size": 475101215,
+      "unpacked": 475078661,
+      "files": 129,
+      "sha256": "6e546ef419f582cc278a01472f9798382478f7ceed8de8499e43b5a52a0a334e",
+      "contents": "a170042ebace3870587089ba677386f27283cb56b6f5585eca3fdb1addd0b278"
+    },
+    {
+      "name": "JLU-Plates-1278-1316.zip",
+      "group": "late",
+      "size": 463237834,
+      "unpacked": 463217376,
+      "files": 117,
+      "sha256": "1d9df5030efd9aadd8d3d8c077001f96b7d98d1d5456612a3deba79a1eebd16d",
+      "contents": "c7f0ac9701f7a66a2e6ff92d01730402ab41a97a92601e4793ca5f354fa17662"
+    },
+    {
+      "name": "JLU-Plates-1317-1354.zip",
+      "group": "late",
+      "size": 470816864,
+      "unpacked": 470796930,
+      "files": 114,
+      "sha256": "de514db3a0dc555da3224b00c11f7c437f920db3700e83149451545f07da8af5",
+      "contents": "9a979724cd2abc073cc78423131f87b2267cff586f8973f3c860faf0ee5b5e05"
+    },
+    {
+      "name": "JLU-Plates-1355-1391.zip",
+      "group": "late",
+      "size": 457795807,
+      "unpacked": 457776397,
+      "files": 111,
+      "sha256": "796c6e07ebe3bfc12b5246bb2380e6dfc132d606f912814ec6a974d1404428d6",
+      "contents": "928a20871eb8069b47823ca192e106f1643c3527bae7b5e4024d2784c1f815f3"
+    }
+  ]
+}

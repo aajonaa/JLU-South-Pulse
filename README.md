@@ -2,15 +2,17 @@
 
 **吉林大学前卫南区的 58 秒 Blender 动画。** 从校名石上的四个字出发，俯瞰校园，看鼎新楼从线框变成红砖建筑，再从连廊飞往清湖。傍晚，315 盏路灯依次点亮，镜头回到石头背面的八字校训。
 
+**[直接下载三维场景 · 230.4 MB](https://github.com/aajonaa/JLU-South-Pulse/releases/download/v1.0.0/JLU-Scenes.zip)**　[获取完整工程](docs/Downloads.md)　[查看全部附件](https://github.com/aajonaa/JLU-South-Pulse/releases/tag/v1.0.0)
+
 ![由蓝色道路与金色建筑构成的吉林大学前卫南区三维校园](docs/poster.jpg)
 
-[工程下载](https://github.com/aajonaa/JLU-South-Pulse/releases) · [镜头与素材来源](docs/Sources.md) · [剪辑手册](docs/Editing.md) · [三维构建](docs/Build.md) · [渲染记录](docs/RenderReport.md)
+[镜头与素材来源](docs/Sources.md) · [剪辑手册](docs/Editing.md) · [三维构建](docs/Build.md) · [渲染记录](docs/RenderReport.md)
 
 **Blender 4.5.3 LTS** · Cycles · 3840 × 2160 · 24 fps · 正片 1,392 帧 · 片头 450 帧
 
 ## 先打开哪个文件
 
-如果只想在校园里看模型，下载发布页的 **JLU-Scenes.zip**，解压后打开 `Blender/02-South-Campus.blend`。转到第 **887** 帧看清湖的一黑一白两只天鹅。数字键盘 0 切换相机视角，F12 渲染当前帧。材质和天空已经打包，查看三维场景无需安装 Python。
+如果只想在校园里看模型，下载 [JLU-Scenes.zip](https://github.com/aajonaa/JLU-South-Pulse/releases/download/v1.0.0/JLU-Scenes.zip)，解压后打开 `Blender/02-South-Campus.blend`。转到第 **887** 帧看清湖的一黑一白两只天鹅。数字键盘 0 切换相机视角，F12 渲染当前帧。材质和天空已经打包，查看三维场景无需安装 Python。
 
 | 工程 | 可以修改的内容 | 建议查看的帧 |
 | --- | --- | --- |
@@ -25,6 +27,20 @@
 
 ![从校名石、建造镜头、清湖到日落的成片画面](docs/frames.jpg)
 
+## 下载剪辑工程
+
+需要剪辑时，可在仓库根目录运行以下命令，下载相应的 Blender 文件、4K 画面、预览、透明图层和音轨。下载工具仅依赖 Python 3.10+ 标准库。
+
+```sh
+git clone https://github.com/aajonaa/JLU-South-Pulse.git
+cd JLU-South-Pulse
+python tools/fetch.py full
+```
+
+完整剪辑与三维场景下载量为 **15.97 GB**。只需要独立片头时，把命令里的 `full` 换成 `opening`，下载量为 **4.98 GB**。需要从夏季基础网格重新搭建场景时，使用 `build` 获取 **166.5 MB** 输入，再按[构建手册](docs/Build.md)运行 `src/save3d.py`。
+
+下载中断后可重新执行。脚本会验证 SHA-256、跳过已完成的文件并保留本地修改。手动下载、断点续传和分包帧号对应关系见[下载清单](docs/Downloads.md)。
+
 ## 制作与署名
 
 影片取材于吉林大学前卫南区。本项目是独立的艺术重建，校园结构、比例、植被和照明含概略建模及艺术处理。项目统计只描述模型。影片中的 84 组建筑网格、5,283 处乔木点位和 315 盏路灯均按工程计算。
@@ -35,4 +51,4 @@
 
 ## English
 
-An independent 58-second Blender animation of Jilin University's Qianwei South Campus in Changchun, China. For the models, extract **JLU-Scenes.zip** from [Releases](https://github.com/aajonaa/JLU-South-Pulse/releases) and open `Blender/02-South-Campus.blend`. Try frame **887** for the swans on Qing Lake or **1242** for the illuminated campus. The three 3D scenes contain packed textures. The video sequencer projects require the media archives. See [production notes](docs/Editing.md) and [data credits](docs/Sources.md).
+An independent 58-second Blender animation of Jilin University's Qianwei South Campus in Changchun, China. For the models, extract [JLU-Scenes.zip](https://github.com/aajonaa/JLU-South-Pulse/releases/download/v1.0.0/JLU-Scenes.zip) and open `Blender/02-South-Campus.blend`. Try frame **887** for the swans on Qing Lake or **1242** for the illuminated campus. The three 3D scenes contain packed textures. The video sequencer projects require the media archives. Run `python tools/fetch.py full` from a clone for the full edit or `python tools/fetch.py opening` for the short. See [production notes](docs/Editing.md) and [data credits](docs/Sources.md).
