@@ -3,3 +3,4 @@
 *.png binary
 *.blend binary
 *.zip binary
+checksums/* linguist-generated=true

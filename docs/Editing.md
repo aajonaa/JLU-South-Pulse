@@ -48,3 +48,16 @@ python -X utf8 -B letter.py short 404:449
 脚本运行环境为 Python 3.11、NumPy、Pillow、OpenCV。字体从 Windows 字体目录或 Titles/fonts 读取，原版使用 Noto Sans SC、Noto Serif SC、Bahnschrift 和 Segoe UI。没有随工程分发系统字体。若文字长度变动较大，可在 titles.py 调整字号和位置。
 
 透明层包含地图署名。另行剪辑发布时请保留对应的资料来源。取材、统计口径、授权链接与分镜在 Sources.md 中。
+
+## 字体与跨平台编辑
+
+原有字幕已渲染到独立的透明 PNG。播放、调色、剪辑或关闭字幕时无需安装下列字体。只有重新生成文字图层时才需要相应字体。
+
+| 排版用途 | 脚本查找的文件 |
+| --- | --- |
+| 中文无衬线 | NotoSansSC-VF.ttf |
+| 中文衬线 | NotoSerifSC-VF.ttf |
+| 数字与大标题 | bahnschrift.ttf |
+| 西文标签 | segoeui.ttf |
+
+脚本先检查 Windows 字体目录，再检查解压目录中的 Blender/Titles/fonts。其他系统可使用有权使用的本地字体，按需在 titles.py 的 font 函数中调整文件名和可变字轴。换字体后建议检查字宽、断行和标注位置。原有图层保留在 Media/Graphics 与 Media/Opening/Graphics，试算结果另存于 Revised。
